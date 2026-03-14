@@ -32,3 +32,7 @@ __pycache__/
 # 临时文件
 temp/
 tmp/
+
+# 部署临时文件
+deploy-package/
+clean-blog-deploy.*
